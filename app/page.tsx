@@ -6,7 +6,7 @@ export default function Home() {
       <div className="max-w-3xl w-full space-y-8">
         <div className="text-center space-y-2">
           <h1 className="text-4xl font-bold text-white tracking-tight">
-            Shorten URLs into something you'll remember
+            Shorten URLs into something you&apos;ll remember
             </h1>
         </div>
         <Shortener/>
